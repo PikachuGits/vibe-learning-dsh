@@ -1,0 +1,13 @@
+node_modules/
+.DS_Store
+
+# 本地测试产物
+work/
+*.log
+
+# 绝不提交凭据
+.env
+.env.*
+credentials.json
+*.key
+*.pem

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Vibe Learning",
+    "description": "问一句想学的，AI 边讲边画一张图。用 DSH 当前接入的模型回答，不需要单独的 API Key。",
+    "detail": "docs/DETAIL.md"
+  }
+}

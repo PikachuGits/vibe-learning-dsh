@@ -1,0 +1,4 @@
+- insert:
+    - id: vibe-learning
+      name: '@local/vibe-learning'
+      config: {}

@@ -1,0 +1,31 @@
+{
+  "name": "@local/vibe-learning",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "在 DSH 里打开 Vibe Learning：问一句，AI 边讲边画一张图，用 DSH 当前接入的模型回答。",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "answer-spec.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}
