@@ -35,7 +35,7 @@ install_bundle(target: "/path/to/vibe-learning-dsh")
 
 ## 前置条件
 
-- DeepSeek Harness（桌面版或 Web 版）
+- **DeepSeek Harness** —— [官方下载](https://github.com/deepseek-ai/deepseek-harness/releases)（桌面版或 Web 版），也可以从 npm 装：`npm i -g @deepseek-ai/dsh`
 - 至少配好一个 LLM provider（DSH 里已经能正常对话就行）
 
 不需要：Claude Code、API Key、额外的 Node 版本。
